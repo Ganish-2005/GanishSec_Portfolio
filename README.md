@@ -2,6 +2,8 @@
 
 Personal cybersecurity portfolio built with React, TypeScript, and Vite. It showcases security projects, experience, CTF platforms, bug bounty Hall of Fame recognitions, and contact information.
 
+**Live website:** [https://ganish-sec-portfolio.vercel.app](https://ganish-sec-portfolio.vercel.app)
+
 ## Requirements
 
 - Node.js (LTS recommended)
