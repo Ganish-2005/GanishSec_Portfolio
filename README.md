@@ -44,10 +44,10 @@ Replace the PDF at `public/resume.pdf` to update the resume linked from the site
 
 ## Deployment
 
-The site is configured for GitHub Pages at:
+This project is configured for Vercel in `vercel.json`. To deploy:
 
-https://ganish-2005.github.io/GanishSec_Portfolio/
+1. Import `Ganish-2005/GanishSec_Portfolio` from the Vercel dashboard.
+2. Keep the detected Vite settings: build command `npm run build`, output directory `dist`.
+3. Deploy. Connect the GitHub repository to automatically deploy future pushes.
 
-Every push to `main` runs the GitHub Actions workflow in `.github/workflows/deploy.yml`, builds the site, and deploys `dist/` to GitHub Pages. To enable it, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-
-To deploy manually to another static host, run `npm run build` and publish the generated `dist/` directory. Update the Vite `base` setting in `vite.config.ts` if the site will be served from a different URL path.
+For local production testing, run `npm run build` and `npm run preview`. `VITE_BASE_PATH` defaults to `/`; set it only when hosting under a URL subpath.
