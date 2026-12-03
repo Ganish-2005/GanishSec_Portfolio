@@ -44,4 +44,10 @@ Replace the PDF at `public/resume.pdf` to update the resume linked from the site
 
 ## Deployment
 
-Run `npm run build` and deploy the generated `dist/` directory to a static hosting provider. Configure the provider to serve `index.html` for the site root.
+The site is configured for GitHub Pages at:
+
+https://ganish-2005.github.io/GanishSec_Portfolio/
+
+Every push to `main` runs the GitHub Actions workflow in `.github/workflows/deploy.yml`, builds the site, and deploys `dist/` to GitHub Pages. To enable it, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+
+To deploy manually to another static host, run `npm run build` and publish the generated `dist/` directory. Update the Vite `base` setting in `vite.config.ts` if the site will be served from a different URL path.

@@ -3,7 +3,7 @@ import { SiteData } from '../types/portfolio';
 export const portfolioData: SiteData = {
     profile: {
         name: "Ganish V",
-        resumeUrl: "/resume.pdf",
+        resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
         email: "ganishv2@gmail.com",
         phone: "+91-9360374848",
         linkedin: "https://www.linkedin.com/in/ganish",
